@@ -1,0 +1,16 @@
+{
+  "name": "seafight-discord",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mini Seafight 2D game for Discord Activities",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && node index.js",
+    "dev:client": "cd client && npx vite --port 5173",
+    "build": "cd client && npx vite build",
+    "start": "cd server && node index.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
